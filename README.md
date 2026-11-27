@@ -6,5 +6,5 @@ Feature: Room Search
 
 
 
-Guests can search for available hotel rooms.
+Guests can search for available rooms.
 
