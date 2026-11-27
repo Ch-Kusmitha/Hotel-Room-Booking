@@ -2,9 +2,9 @@ Hotel Room Booking System
 
 
 
-Feature: Room Search
+Feature: Guest Details
 
 
 
-Guests can search for available hotel rooms.
+Guests can enter their personal details.
 
